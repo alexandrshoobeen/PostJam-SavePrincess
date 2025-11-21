@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://6xg0g81d75q7"]
+
+[ext_resource type="Script" uid="uid://cacu37kpy7skm" path="res://Room/room.gd" id="1_0j4tc"]
+[ext_resource type="Texture2D" uid="uid://btttgu5urqb31" path="res://Room/фон2.0-lheuqj.png" id="1_i7vs8"]
+
+[node name="Room" type="Node2D"]
+script = ExtResource("1_0j4tc")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(1920, 1080)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+texture_repeat = 2
+texture = ExtResource("1_i7vs8")
+centered = false
